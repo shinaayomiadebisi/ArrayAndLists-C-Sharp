@@ -1,0 +1,14 @@
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/bin/Debug/net10.0/ArrayAndLists-C-Sharp
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/bin/Debug/net10.0/ArrayAndLists-C-Sharp.deps.json
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/bin/Debug/net10.0/ArrayAndLists-C-Sharp.runtimeconfig.json
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/bin/Debug/net10.0/ArrayAndLists-C-Sharp.dll
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/bin/Debug/net10.0/ArrayAndLists-C-Sharp.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/obj/Debug/net10.0/ArrayAndLists-C-Sharp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/obj/Debug/net10.0/ArrayAndLists-C-Sharp.AssemblyInfoInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/obj/Debug/net10.0/ArrayAndLists-C-Sharp.AssemblyInfo.cs
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/obj/Debug/net10.0/ArrayAndLists-C-Sharp.csproj.CoreCompileInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/obj/Debug/net10.0/ArrayAndLists-C-Sharp.dll
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/obj/Debug/net10.0/refint/ArrayAndLists-C-Sharp.dll
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/obj/Debug/net10.0/ArrayAndLists-C-Sharp.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/obj/Debug/net10.0/ArrayAndLists-C-Sharp.genruntimeconfig.cache
+/Users/mac/Documents/Portfolio/Backend/C#/ArrayAndLists-C-Sharp/ArrayAndLists-C-Sharp/obj/Debug/net10.0/ref/ArrayAndLists-C-Sharp.dll
